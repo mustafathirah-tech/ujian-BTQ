@@ -1,6 +1,6 @@
 # Menghubungkan kuis BTQ ke Google Sheet
 
-Saat ini `config-kuis.js` masih kosong, jadi kuis berjalan dalam **mode mandiri**: nilai hanya tampil di layar siswa. Agar nilai tercatat di Google Sheet, pasang script ini sekali (kira-kira 10 menit). Hasil kelas 6A dan 6B masuk ke tab terpisah.
+Agar nilai tercatat di Google Sheet, pasang script ini sekali (kira-kira 10 menit). Hasil kelas 6A dan 6B masuk ke tab terpisah.
 
 ## 1. Buat Google Sheet dan pasang script
 1. Buka [sheets.new](https://sheets.new), lalu beri nama, misalnya **Nilai Ujian Semester BTQ**.
